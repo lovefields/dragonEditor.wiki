@@ -4,7 +4,7 @@ let minute = 10; // set minute
 setInterval(async function(){
   let editorData = editor.getContentData(); // get dragonEditor content data
   let yourData = new FormData(form);
-  yourData.append('contents', editorData);
+  yourData.append('contents', JSON.stringify(editorData));
 
   //ajax
   let result = await fetch(yourURL, {
