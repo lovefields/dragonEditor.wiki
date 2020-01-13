@@ -1,7 +1,10 @@
 First we need `getContentData` function; If you didn't set `let editor = dragonEditor.init()` add that please.
 ```js
+let minute = 10;
 setInterval(async function(){
   let editorData = editor.getContentData();
+  let yourData = new FormData(form);
+  yourData.append('contents', editorData);
 
   let result = await fetch(yourURL, {
     'method' : 'POST',
@@ -11,5 +14,5 @@ setInterval(async function(){
     throw new Error('Network response was not ok.')
   );
   // your wrok
-}, (60 * 1000) * minit);
+}, (60 * 1000) * minute);
 ```
