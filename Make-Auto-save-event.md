@@ -1,6 +1,6 @@
 First, we use `getContentData` function; If you didn't set `let editor = dragonEditor.init()` add that please.
 ```js
-let minute = 10; // set minute time
+let minute = 10; // set minute
 setInterval(async function(){
   let editorData = editor.getContentData(); // get dragonEditor content data
   let yourData = new FormData(form);
