@@ -1,11 +1,12 @@
-First we need `getContentData` function; If you didn't set `let editor = dragonEditor.init()` add that please.
+First, we use `getContentData` function; If you didn't set `let editor = dragonEditor.init()` add that please.
 ```js
-let minute = 10;
+let minute = 10; // set minute time
 setInterval(async function(){
-  let editorData = editor.getContentData();
+  let editorData = editor.getContentData(); // get dragonEditor content data
   let yourData = new FormData(form);
   yourData.append('contents', editorData);
 
+  //ajax
   let result = await fetch(yourURL, {
     'method' : 'POST',
     'body' : yourData
@@ -13,6 +14,6 @@ setInterval(async function(){
     if (response.ok) return response.json();
     throw new Error('Network response was not ok.')
   );
-  // your wrok
+  // your work
 }, (60 * 1000) * minute);
 ```
