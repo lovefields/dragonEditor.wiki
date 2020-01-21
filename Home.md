@@ -1,1 +1,6 @@
-Welcome to the dragonEditor wiki!
+##standard
+```js
+const editor = dragonEditor.init(wrap, {
+   'options' : 'value'
+});
+```
