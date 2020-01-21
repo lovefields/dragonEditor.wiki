@@ -4,6 +4,7 @@ const editor = dragonEditor.init('.editor_area', {
     'mediaUploadURL' : 'yourURL',
     'mediaUpdateURL' : 'yourURL',
     'mediaDelURL' : 'yourURL',
+    'defaultLinkBoxImage' : 'imageURL'
 });
 ```
 Demo - https://dico.me/dragonEditor
