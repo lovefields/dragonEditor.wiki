@@ -1,3 +1,15 @@
+You can change message in this code.
+```js
+const editor = dragonEditor.init(null, {
+	'messageName' : 'yourText'
+});
+```
+OR
+```js
+editor.setOptionValue('messageName', 'yourText');
+```
+
+
 ### messageNotSelecCodepen :: string
 Default : You didn't select Codepen
 
