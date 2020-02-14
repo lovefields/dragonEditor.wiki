@@ -12,4 +12,4 @@ Demo - [https://dico.me/dragonEditor](https://dico.me/dragonEditor)
 # Index
  - [Options]()
  - [Auto save](https://github.com/lovefields/dragonEditor/wiki/Auto-save)
- - [Alert message]()
+ - [Alert message](https://github.com/lovefields/dragonEditor/wiki/Alet-message)
