@@ -1,4 +1,4 @@
-You can change message in this code.
+You can change message at this code.
 ```js
 const editor = dragonEditor.init(null, {
 	'messageName' : 'yourText'
