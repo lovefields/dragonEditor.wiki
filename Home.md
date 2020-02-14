@@ -7,4 +7,9 @@ const editor = dragonEditor.init('.editor_area', {
     'defaultLinkBoxImage' : 'imageURL'
 });
 ```
-Demo - https://dico.me/dragonEditor
+Demo - [https://dico.me/dragonEditor](https://dico.me/dragonEditor)
+
+# Index
+ - [Options]()
+ - [Auto save]()
+ - [Alert message]()
