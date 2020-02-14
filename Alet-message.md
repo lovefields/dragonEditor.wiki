@@ -26,7 +26,7 @@ Default : No item selected Please try again.
 Default : Could not get data
 
 ### messageExceedSize :: string
-Default : Can't exceed [size]px
+Default : Can't exceed [size]px<br>
 [size] is 'maxImageWidth' or 'maxCodepenHeight' in options.
 
 ### messageWrongNode :: string
