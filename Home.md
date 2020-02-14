@@ -11,5 +11,5 @@ Demo - [https://dico.me/dragonEditor](https://dico.me/dragonEditor)
 
 # Index
  - [Options]()
- - [Auto save]()
+ - [Auto save](https://github.com/lovefields/dragonEditor/wiki/Make-Auto-save-event)
  - [Alert message]()
