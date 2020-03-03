@@ -1,1 +1,2 @@
-[View Demo](https://dico.me/dragonEditor)
+- [View Demo](https://dico.me/dragonEditor)
+- [Blog](https://dico.me)
