@@ -1,10 +1,9 @@
 ## standard
 ```js
-const editor = dragonEditor.init('.editor_area', {
-    'mediaUploadURL' : 'yourURL',
-    'mediaUpdateURL' : 'yourURL',
-    'mediaDelURL' : 'yourURL',
-    'defaultLinkBoxImage' : 'imageURL'
+const editor = dragonEditor();
+// OR
+const editor = dragonEditor("selector", {
+    key: "value"
 });
 ```
 Demo - [https://dico.me/dragonEditor](https://dico.me/dragonEditor)
